@@ -1,0 +1,41 @@
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- <div class="sidebar">
+        <button onclick="newChat()">+ New Chat</button>
+    </div> -->
+    <div class="sidebar">
+    <button onclick="newChat()">+ New Chat</button>
+    <div id="chatList"></div>
+    </div>
+    <div class="main">
+
+        <div class="topbar">
+            <input type="file" id="pdf">
+            <button onclick="upload()">Upload PDF</button>
+        </div>
+
+        <div id="chatBox" class="chat-box"></div>
+
+        <div class="input-area">
+            <input id="question" placeholder="Ask something...">
+            <button onclick="ask()">Send</button>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

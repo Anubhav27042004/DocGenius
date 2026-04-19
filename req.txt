@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+pymysql
+passlib[bcrypt]
+python-multipart
+python-jose
+langchain
+langchain-community
+langchain-huggingface
+langchain-groq
+pypdf
+faiss-cpu
